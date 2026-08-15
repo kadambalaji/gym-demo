@@ -1,0 +1,1 @@
+window.addEventListener("scroll",()=>document.querySelector(".navbar").classList.toggle("scrolled",scrollY>40));
